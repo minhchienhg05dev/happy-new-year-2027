@@ -534,7 +534,7 @@ function taiDan(){
   try{
     if(!chia) throw 0;
     khoa=await crypto.subtle.importKey('raw',b64(chia),'AES-GCM',false,['decrypt']);
-    const n=JSON.parse(new TextDecoder().decode(await giai('loi-f58294e752.bin')));
+    const n=JSON.parse(new TextDecoder().decode(await giai('loi-5b87d30cc3.bin')));
     await Promise.all(['183.bin','182.bin'].map(f=>layAnh(f,'image/webp').catch(()=>{})));
     document.title=n.ten; cho.remove(); document.body.insertAdjacentHTML('afterbegin',n.than); taiDan(); trang();
   }catch(e){ console.error(e); cho.classList.add('khoa'); cho.querySelector('p').textContent='Trang này chỉ mở được bằng đường link đầy đủ. Bạn mở lại đúng link đã được gửi nhé.' }
